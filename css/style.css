@@ -1,0 +1,1761 @@
+* {
+    text-decoration: none;
+    text-transform: capitalize;
+    outline: none;
+    list-style: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Tajawal;
+}
+a {
+    color: #ffffff;
+}
+span {
+    font-size: 15px;
+}
+p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+h1 {
+    font-size: 45px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 674px;
+    background: linear-gradient(180deg, #072FB5 0%, #0C35BC 100%);
+}
+.header .pro-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 120px;
+    position: relative;
+}
+.header .pro-container .nav-bar {
+    position: relative;
+}
+.header .pro-container .nav-bar ul {
+    display: flex;
+    gap: 40px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+.header .pro-container .nav-bar ul li a {
+    font-size: 20px;
+    transition: 0.5s ease-in-out;
+}
+.header .pro-container .nav-bar ul li a:hover {
+    color: rgba(226, 14, 226, 0.867);
+}
+.header .pro-container .login {
+    background-color: #202d5a;
+    padding: 10px 20px;
+    cursor: pointer;
+    display: flex;
+    border-radius: 10px;
+    color: #fff;
+    gap: 10px;
+    font-size: 20px;
+    width: fit-content;
+    justify-content: flex-end;
+    align-items: center;
+    transition: background-color 0.5s ease;
+}
+.header .pro-container .login:hover {
+    background-color: #2a3b7a;
+}
+.header .pro-container .login .shop {
+    margin: 0 0 3px;
+    font-size: 16px;
+}
+.header .pro-container .logo {
+    display: flex;
+    width: 10%;
+    background-color: #ffffff6b;
+}
+.header .pro-container .logo img {
+    width: 100%;
+    height: 120px;
+}
+.header .pro-container .menu-icon,
+.header .pro-container .close-icon {
+    font-size: 24px;
+    color: #fff;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    display: none;
+}
+.header .pro-container .close-icon {
+    top: 20px;
+    right: 20px;
+}
+
+/* Hero Section */
+.header .herosec {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.header .herosec .descr {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    color: #fff;
+    position: relative;
+}
+.header .herosec .img img {
+    width: 100%;
+    height: 490px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.login.shopp {
+    background-color: #202d5a;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    color: #fff;
+    font-size: 18px;
+    width: fit-content;
+    align-self: flex-end;
+    gap: 10px;
+    transition: background-color 0.5s ease;
+}
+.login.shopp:hover {
+    background-color: #2a3b7a;
+}
+.login.shopp .shop {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* About Us */
+.about-us {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 616px;
+    padding: 80px 80px;
+}
+.about-us .img {
+    width: fit-content;
+}
+.about-us .img img {
+    width: 536px;
+    height: 456px;
+    aspect-ratio: 67/57;
+}
+.about-us .about {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: flex-start;
+    align-self: flex-start;
+    align-items: flex-end;
+    width: fit-content;
+}
+.about-us .about h3 {
+    background-color: #E6E9F5;
+    color: #203684;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 30px;
+}
+.about-us .service .services {
+    display: flex;
+    flex-wrap: wrap;
+}
+.about-us .service .services .ser {
+    margin-top: 20px;
+    display: flex;
+    width: 50%;
+    flex-wrap: nowrap;
+}
+.about-us .service .services .ser i {
+    font-size: 20px;
+    margin-top: 10px;
+    margin-left: 6px;
+    color: #0321e5;
+}
+.about-us .service .services .ser span {
+    font-size: 25px;
+}
+
+/* Swiper */
+.slide .container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.slide .container .pro {
+    display: flex;
+    justify-content: space-between;
+}
+.slide {
+    width: 90%;
+    margin: auto;
+    margin-top: 200px;
+}
+.swiper {
+    width: 100%;
+    padding: 40px 20px;
+}
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    width: 100%;
+    max-width: 300px;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+}
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.product-card h2 {
+    font-size: 16px;
+    margin: 10px 0 5px;
+    color: #333;
+}
+.product-card .des {
+    color: #2a2a2a;
+    margin: 20px;
+}
+.product-card p {
+    font-weight: bold;
+    color: #0011ff;
+    font-size: 15px;
+}
+.swiper-pagination {
+    margin-top: 50px;
+}
+.swiper-pagination-bullet {
+    background: #999;
+    opacity: 1;
+}
+.swiper-pagination-bullet-active {
+    background: #007bff;
+}
+
+/* Advantage */
+.advantage {
+    width: 95%;
+    border-radius: 20px;
+    margin: auto;
+    text-align: center;
+    background-color: #66636365;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 200px;
+}
+.advantage h3 {
+    margin-top: 20px;
+    background-color: #2030b8;
+    width: fit-content;
+    color: #ffffffc2;
+    border-radius: 20px;
+    font-size: 30px;
+    padding: 10px;
+}
+.advantage p {
+    padding: 0 30px;
+    font-size: 18px;
+}
+.advantage .our-advantage {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 20px;
+}
+.advantage .our-advantage .this {
+    width: 30%;
+    background-color: #f6e6e6;
+    border-radius: 30px;
+    height: auto;
+    text-align: right;
+    padding: 20px;
+}
+.advantage .our-advantage .this img {
+    width: 200px;
+    height: 120px;
+    aspect-ratio: 3/2;
+}
+.advantage .our-advantage .this p {
+    font-size: 22px;
+}
+.advantage .our-advantage .this h2 {
+    margin: 20px;
+}
+
+/* Partners */
+.partners {
+    width: 95%;
+    margin: auto;
+    text-align: center;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.partners h2 {
+    color: #0321e5;
+}
+.partners-swiper {
+    width: 100%;
+    padding: 20px 0;
+}
+.partners-swiper .swiper-slide {
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.partners-swiper img {
+    width: 100%;
+    max-height: 50px;
+    object-fit: contain;
+    transition: filter 0.3s;
+}
+.partners-swiper img:hover {
+    filter: grayscale(0%);
+}
+.partners-swiper .swiper-wrapper {
+    transition-timing-function: linear !important;
+}
+
+/* Form */
+.form {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    width: 100%;
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+}
+.form .container {
+    width: 95%;
+    text-align: right;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 80px 40px;
+}
+.form .container .form-contact {
+    background-color: #dbdbdb;
+    padding: 40px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 20px;
+}
+.form .container .form-contact .form1 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.form .container .form-contact .form1 .user {
+    display: flex;
+    justify-content: space-between;
+}
+.form .container .form-contact .form1 .user .user1 {
+    display: flex;
+    flex-direction: column;
+}
+.form .container .form-contact .form1 .user .user1 label {
+    font-size: 20px;
+}
+.form .container .form-contact .form1 .user .user1 input {
+    width: 300px;
+    height: 50px;
+    text-align: right;
+    padding: 10px;
+    font-size: 20px;
+}
+.form .container .form-contact .form1 .tel input {
+    width: 650px;
+    height: 50px;
+    text-align: right;
+    padding: 10px;
+    font-size: 20px;
+}
+.form .container .form-contact .form1 .text-erea textarea {
+    width: 650px;
+    height: 80px;
+    text-align: right;
+    padding: 20px;
+}
+.form .container .form-contact .form1 .submit button {
+    color: #fff;
+    width: 150px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #0321e5;
+    outline: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+.form .container .our-team {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    gap: 30px;
+}
+.form .container .our-team .gmail h4 {
+    opacity: 0.5;
+    margin-bottom: 5px;
+}
+.form .container .our-team .gmail .login {
+    background-color: transparent;
+    outline: none;
+    border: transparent;
+    color: white;
+    font-size: 30px;
+}
+.form .container .our-team .gmail .login span {
+    font-size: 25px;
+}
+
+/* Footer */
+.form .container2 {
+    background-color: #fff;
+    width: 100%;
+    text-align: right;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 80px 40px;
+}
+.form .container2 .footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.form .container2 .footer .icons {
+    display: flex;
+    gap: 30px;
+}
+.form .container2 .footer .icons i {
+    font-size: 30px;
+    cursor: pointer;
+    color: #fff;
+    background-color: #0321e5;
+    padding: 10px;
+    transition: 0.5s ease;
+    border-radius: 20px;
+}
+.form .container2 .footer .icons i:hover {
+    background-color: #000000;
+}
+.form .container2 .footer .info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.form .container2 .footer .pharma {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+.form .container2 .footer .pharma img {
+    width: 100%;
+}
+.form .end {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    width: 80%;
+    margin: auto;
+    background-color: #000;
+    color: #ddd;
+}
+.form .end ul {
+    display: flex;
+    gap: 20px;
+}
+.form .end h5 {
+    opacity: 0.5;
+}
+
+/* Responsive Design */
+
+/* Tablet (1024px) */
+@media (max-width: 1024px) {
+    .header {
+        height: 600px;
+    }
+    .header .pro-container {
+        width: 95%;
+        height: 100px;
+    }
+    .header .pro-container .nav-bar ul {
+        gap: 20px;
+    }
+    .header .pro-container .nav-bar ul li a {
+        font-size: 18px;
+    }
+    .header .pro-container .login {
+        padding: 8px 16px;
+        font-size: 18px;
+    }
+    .header .pro-container .login .shop {
+        font-size: 14px;
+    }
+    .header .pro-container .logo {
+        width: 15%;
+    }
+    .header .herosec {
+        width: 95%;
+        padding: 15px 0;
+    }
+    .header .herosec .descr {
+        gap: 30px;
+        width: fit-content;
+    }
+    h1 {
+        font-size: 38px;
+    }
+    p {
+        font-size: 18px;
+    }
+    .header .herosec .img img {
+        height: 400px;
+    }
+    .login.shopp {
+        font-size: 16px;
+        padding: 8px 16px;
+    }
+    .login.shopp .shop {
+        font-size: 14px;
+    }
+    .about-us {
+        height: auto;
+        padding: 40px 20px;
+    }
+    .about-us .img img {
+        width: 400px;
+        height: 340px;
+    }
+    .about-us .about {
+        width: 100%;
+    }
+    .about-us .service .services .ser {
+        width: 100%;
+    }
+    .slide {
+        margin-top: 100px;
+    }
+    .product-card {
+        max-width: 250px;
+    }
+    .advantage {
+        margin-top: 100px;
+    }
+    .advantage .our-advantage {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .advantage .our-advantage .this {
+        width: 100%;
+    }
+    .partners {
+        padding: 20px 0;
+    }
+    .partners-swiper .swiper-slide img {
+        max-height: 40px;
+    }
+    .form .container {
+        padding: 40px 20px;
+    }
+    .form .container .form-contact .form1 .user .user1 input {
+        width: 200px;
+    }
+    .form .container .form-contact .form1 .tel input,
+    .form .container .form-contact .form1 .text-erea textarea {
+        width: 100%;
+    }
+    .form .container2 {
+        padding: 40px 20px;
+    }
+    .form .container2 .footer .pharma {
+        width: 40%;
+    }
+}
+
+/* Mobile Large (768px) */
+@media (max-width: 768px) {
+    .header {
+        height: auto;
+    }
+    .header .pro-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        height: auto;
+        padding: 15px 0;
+    }
+    .header .pro-container .nav-bar {
+        width: 100%;
+        position: relative;
+    }
+    .header .pro-container .nav-bar ul {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        background-color: #0C35BC;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: 60px 20px 20px;
+        z-index: 10;
+    }
+    .header .pro-container .nav-bar ul.active {
+        display: flex;
+    }
+    .header .pro-container .nav-bar ul li a {
+        font-size: 16px;
+    }
+    .header .pro-container .login {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+    .header .pro-container .logo {
+        width: 50%;
+    }
+        .header .pro-container .logo img{
+            width: 100%;
+        }
+    .header .pro-container .menu-icon {
+        display: block;
+          
+    }
+    .header .pro-container .close-icon {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right:15px ;
+    }
+    .header .herosec {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .header .herosec .descr {
+        text-align: center;
+        align-items: center;
+        width: 100%;
+        gap: 20px;
+    }
+    h1 {
+        font-size: 32px;
+    }
+    p {
+        font-size: 16px;
+    }
+    .header .herosec .img img {
+        height: 300px;
+    }
+    .login.shopp {
+        align-self: center;
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+    .about-us {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+    .about-us .img img {
+        width: 100%;
+        height: auto;
+    }
+    .about-us .about {
+        align-items: center;
+        text-align: center;
+    }
+    .slide {
+        margin-top: 50px;
+    }
+    .swiper {
+        padding: 20px 10px;
+    }
+    .product-card {
+        max-width: 200px;
+    }
+    .advantage .our-advantage .this p {
+        font-size: 18px;
+    }
+    .partners-swiper {
+        slidesPerView: 3;
+    }
+    .form .container {
+        flex-direction: column;
+    }
+    .form .container .form-contact {
+        width: 100%;
+    }
+    .form .container .our-team {
+        text-align: center;
+    }
+    .form .container2 .footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .form .container2 .footer .pharma {
+        width: 100%;
+    }
+    .form .end {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Mobile Small (480px) */
+@media (max-width: 480px) {
+    .header .pro-container {
+        padding: 10px 0;
+    }
+    .header .pro-container .nav-bar ul li a {
+        font-size: 14px;
+    }
+    .header .pro-container .login {
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+    .header .pro-container .login .shop {
+        font-size: 12px;
+    }
+    .header .pro-container .logo {
+        width: 35%;
+    }
+    .header .herosec {
+        padding: 10px 0;
+    }
+    h1 {
+        font-size: 24px;
+    }
+    p {
+        font-size: 14px;
+    }
+    .header .herosec .img img {
+        height: 200px;
+    }
+    .login.shopp {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+    .login.shopp .shop {
+        font-size: 12px;
+    }
+    .about-us .img img {
+        width: 100%;
+        height: auto;
+    }
+    .about-us .service .services .ser span {
+        font-size: 20px;
+    }
+    .slide {
+        margin-top: 30px;
+    }
+    .product-card {
+        max-width: 100%;
+    }
+    .advantage {
+        margin-top: 50px;
+    }
+    .advantage .our-advantage .this img {
+        width: 150px;
+        height: 90px;
+    }
+    .partners-swiper {
+        slidesPerView: 2;
+    }
+    .form .container .form-contact .form1 .user {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .form .container .form-contact .form1 .user .user1 input {
+        width: 100%;
+    }
+    .form .container .form-contact .form1 .tel input,
+    .form .container .form-contact .form1 .text-erea textarea {
+        width: 100%;
+    }
+    .form .container .form-contact .form1 .submit button {
+        width: 100px;
+        font-size: 16px;
+    }
+}
+
+
+
+/*about-us */
+/* .about-pharma{
+    width: 90%;
+    margin: auto;
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: #000;
+    padding: 40px 80px;
+}
+.about-pharma h3{
+    font-size: 25px;
+    color: #007bff;
+    background-color: #fff;
+    border-radius: 30px;
+    padding: 10px;
+}
+.about-pharma h2{
+    color: #0b11b5b0;
+}
+.about-pharma p{
+    color: #ffffff5c;
+    font-size: 22px;
+}
+.about-pharma .img{
+    display: flex;
+    width: 100%;
+    border-radius: 20px;
+}
+.about-pharma .img img{
+    border-radius: 20px;
+    width: 25%;
+}
+/* story us */
+.story{
+    width: 100%;
+    background-color: #b7acac58;
+}
+.story .container{
+    width: 97%;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    padding: 40px 80px;
+
+}
+.story .container h1{
+    color: #007bff;
+}
+.story .container p{
+    text-align: center;
+}
+.story .private{
+    display: flex;
+}
+.story .container .private .pharma{
+    width: 40%;
+    border: 1px solid rgb(77, 72, 72);
+    padding: 20px;
+    margin: 0 25px;
+    border-radius:40px ;
+    transition: 0.5s ease;
+}
+.story .container .private .pharma:hover{
+    border: 1px solid rgb(255, 0, 0);
+
+}
+.story .container .private .pharma h2{
+    text-align: right;
+    margin-bottom: 10px;
+
+} */
+/* product
+.product-header{
+    height: 120px;
+}
+.product{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.product .details{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: right;
+}
+.product .details .prothis{
+    display: flex;
+    justify-content: space-between  ;
+}
+.product .details .prothis .icon {
+    display: flex;
+    gap: 50px;
+    font-size: 35px;
+}
+
+.product .details .prothis h3 {
+    background-color: #605aaa98;
+    border-radius: 10px;
+    color: #0011ff;
+    padding: 10px;
+
+}
+.product .details h1{
+    color: #0011ff;
+}
+.product .details .delv{
+    display: flex;
+    align-self:flex-end;
+    justify-content: flex-end;
+    padding: 10px;
+    align-items: center;
+    gap: 10px;
+    background-color: #a0a0a0;
+    width: 100%;
+}
+
+.product .details .delv i{
+    color: #000000;
+}
+.product .details .buttons{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.product .details .buttons input{
+    width: 15%;
+    height: 30px;
+    text-align: center;
+    font-size: 30px;
+    border-radius: 10px;
+}
+.product .details .buttons button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius:15px;
+    gap: 10px;
+    outline: none;
+    border: transparent;
+    background-color: #007bff;
+    color: #fff;
+}
+.product .details .buttons button i{
+    font-size: 20px ;
+}
+.product .img{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+.product .img img {
+    width: 100%;
+    background-color: rgba(200, 191, 200, 0.68);
+    margin-bottom: 10px;
+    border-radius: 20px;
+
+}
+.product .img .images{
+    display: flex;
+    gap: 10px;
+}
+.product .img .images img{
+    background-color: transparent;
+    border: 1px solid rgb(114, 109, 109);
+
+}
+.explain{
+    width: 95%;
+    margin:100px auto;
+    display: flex;
+    justify-content: space-between;
+    text-align: right;
+}
+.explain .head{
+    display: flex;
+    align-self: flex-end;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #007bff;
+} */
+ * {
+    text-decoration: none;
+    text-transform: capitalize;
+    outline: none;
+    list-style: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Tajawal;
+}
+a {
+    color: #ffffff;
+}
+span {
+    font-size: 15px;
+}
+p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+h1 {
+    font-size: 45px;
+}
+
+/* Header */
+.product-header {
+    height: 120px;
+}
+.header .pro-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 120px;
+    position: relative;
+}
+.header .pro-container .nav-bar {
+    position: relative;
+}
+.header .pro-container .nav-bar ul {
+    display: flex;
+    gap: 40px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+.header .pro-container .nav-bar ul li a {
+    font-size: 20px;
+    transition: 0.5s ease-in-out;
+}
+.header .pro-container .nav-bar ul li a:hover {
+    color: rgba(226, 14, 226, 0.867);
+}
+.header .pro-container .login {
+    background-color: #202d5a;
+    padding: 10px 20px;
+    cursor: pointer;
+    display: flex;
+    border-radius: 10px;
+    color: #fff;
+    gap: 10px;
+    font-size: 20px;
+    width: fit-content;
+    justify-content: flex-end;
+    align-items: center;
+    transition: background-color 0.5s ease;
+}
+.header .pro-container .login:hover {
+    background-color: #2a3b7a;
+}
+.header .pro-container .login .shop {
+    margin: 0 0 3px;
+    font-size: 16px;
+}
+.header .pro-container .logo {
+    display: flex;
+    width: 10%;
+    background-color: #ffffff6b;
+}
+.header .pro-container .logo img {
+    width: 100%;
+    height: 120px;
+}
+.header .pro-container .menu-icon,
+.header .pro-container .close-icon {
+    font-size: 24px;
+    color: #fff;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    display: none;
+}
+.header .pro-container .close-icon {
+    top: 20px;
+    right: 20px;
+}
+
+/* Product Section */
+.product {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 90%;
+    margin: 50px auto;
+}
+.product .details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: right;
+    width: 50%;
+}
+.product .details .prothis {
+    display: flex;
+    justify-content: space-between;
+}
+.product .details .prothis .icon {
+    display: flex;
+    gap: 20px;
+    font-size: 25px;
+}
+.product .details .prothis h3 {
+    background-color: #605aaa98;
+    border-radius: 10px;
+    color: #0011ff;
+    padding: 10px;
+}
+.product .details h1 {
+    color: #0011ff;
+}
+.product .details .delv {
+    display: flex;
+    align-self: flex-end;
+    justify-content: flex-end;
+    padding: 10px;
+    align-items: center;
+    gap: 10px;
+    background-color: #a0a0a0;
+    width: 100%;
+}
+.product .details .delv i {
+    color: #000000;
+}
+.product .details .buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.product .details .buttons input {
+    width: 15%;
+    height: 40px;
+    text-align: center;
+    font-size: 20px;
+    border-radius: 10px;
+}
+.product .details .buttons button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    gap: 10px;
+    outline: none;
+    border: transparent;
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px;
+}
+.product .details .buttons button i {
+    font-size: 20px;
+}
+.product .img {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+.product .img img {
+    width: 100%;
+    background-color: rgba(200, 191, 200, 0.68);
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+.product .img .images {
+    display: flex;
+    gap: 10px;
+}
+.product .img .images img {
+    background-color: transparent;
+    border: 1px solid rgb(114, 109, 109);
+    width: 33.33%;
+}
+
+/* Explain Section */
+.explain {
+    width: 95%;
+    margin: 100px auto;
+    display: flex;
+    justify-content: space-between;
+    text-align: right;
+}
+.explain .head {
+    display: flex;
+    align-self: flex-end;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #007bff;
+}
+.explain .ex h2 {
+    font-size: 24px;
+}
+.explain .ex p {
+    font-size: 18px;
+}
+
+/* Footer */
+.form {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    width: 100%;
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+}
+.form .container2 {
+    background-color: #fff;
+    width: 100%;
+    text-align: right;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 80px 40px;
+}
+.form .container2 .footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.form .container2 .footer .icons {
+    display: flex;
+    gap: 30px;
+}
+.form .container2 .footer .icons i {
+    font-size: 30px;
+    cursor: pointer;
+    color: #fff;
+    background-color: #0321e5;
+    padding: 10px;
+    transition: 0.5s ease;
+    border-radius: 20px;
+}
+.form .container2 .footer .icons i:hover {
+    background-color: #000000;
+}
+.form .container2 .footer .info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.form .container2 .footer .pharma {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+.form .container2 .footer .pharma img {
+    width: 100%;
+}
+.form .end {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    width: 80%;
+    margin: auto;
+    background-color: #000;
+    color: #ddd;
+}
+.form .end ul {
+    display: flex;
+    gap: 20px;
+}
+.form .end h4 {
+    opacity: 0.5;
+}
+/*  */
+.slides{
+    margin-bottom: 50px;
+}
+
+/* Responsive Design product */
+
+/* Tablet (1024px) */
+@media (max-width: 1024px) {
+    .header .pro-container {
+        width: 95%;
+        height: 100px;
+    }
+    .header .pro-container .nav-bar ul {
+        gap: 20px;
+    }
+    .header .pro-container .nav-bar ul li a {
+        font-size: 18px;
+    }
+    .header .pro-container .login {
+        padding: 8px 16px;
+        font-size: 18px;
+    }
+    .header .pro-container .login .shop {
+        font-size: 14px;
+    }
+    .header .pro-container .logo {
+        width: 15%;
+    }
+    .product {
+        width: 95%;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .product .details {
+        width: 100%;
+    }
+    .product .img {
+        width: 50%;
+    }
+    .product .details .buttons input {
+        width: 20%;
+    }
+    .explain {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .form .container2 {
+        padding: 40px 20px;
+    }
+    .form .container2 .footer .pharma {
+        width: 40%;
+    }
+}
+
+/* Mobile Large (768px) */
+@media (max-width: 768px) {
+    .header .pro-container {
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        height: fit-content;
+        padding: 15px 0;
+    }
+    .header .pro-container .nav-bar {
+        width: 100%;
+    }
+    .header .pro-container .nav-bar ul {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        background-color: #0C35BC;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: 60px 20px 20px;
+        z-index: 10;
+        position: relative;
+    }
+    .header .pro-container .nav-bar ul.active {
+        display: flex;
+    }
+    .header .pro-container .nav-bar ul li a {
+        font-size: 16px;
+    }
+    .header .pro-container .login {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+    .header .pro-container .logo {
+        width: 25%;
+    }
+    .header .pro-container .menu-icon {
+        display: block;
+        position: absolute;
+        top: 45%;
+        right: 50% ;
+    }
+    .header .pro-container .close-icon {
+        display: block;    
+        position: absolute;
+        top: 20px;
+        right:15px ;
+    }
+    .product .details {
+        width: 100%;
+    }
+    .product .img {
+        width: 80%;
+    }
+    .product .details .prothis .icon {
+        gap: 15px;
+        font-size: 20px;
+    }
+    .slides .container .pro{
+        gap: 40px;
+        text-align: center;
+    }
+    .product .details .buttons input {
+        width: 30%;
+    }
+    .explain .ex h2 {
+        font-size: 20px;
+    }
+    .explain .ex p {
+        font-size: 16px;
+    }
+    .form .container2 .footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .form .container2 .footer .pharma {
+        width: 100%;
+    }
+    .form .end {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Mobile Small (480px) */
+@media (max-width: 480px) {
+    .header .pro-containers {
+        flex-direction: row;
+        align-items: center;
+        /* justify-content: space-between; */
+        padding: 10px 0;
+    }
+    .header .pro-container .nav-bar ul li a {
+        font-size: 14px;
+    }
+    .header .pro-container .login {
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+    .header .pro-container .login .shop {
+        font-size: 12px;
+    }
+    .header .pro-container .logo {
+        width: 35%;
+        
+    }
+    h1 {
+        font-size: 30px;
+    }
+    p {
+        font-size: 14px;
+    }
+    .product .img {
+        width: 100%;
+    }
+    .product .details .prothis h3 {
+        font-size: 16px;
+    }
+    .product .details .buttons input {
+        width: 40%;
+        font-size: 16px;
+    }
+    .product .details .buttons button {
+        font-size: 14px;
+    }
+    .explain .head {
+        font-size: 14px;
+    }
+    .form .container2 .footer .icons i {
+        font-size: 20px;
+    }
+    .form .container2 .footer .info {
+        gap: 15px;
+    }
+    .form .container2 .footer .pharma p {
+        font-size: 14px;
+    }
+}
+/* Responsive Design about-us */
+/* About Pharma */
+.about-pharma {
+    width: 90%;
+    margin: auto;
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: #000;
+    padding: 40px 80px;
+}
+.about-pharma h3 {
+    font-size: 25px;
+    color: #007bff;
+    background-color: #fff;
+    border-radius: 30px;
+    padding: 10px;
+}
+.about-pharma h2 {
+    color: #0b11b5b0;
+}
+.about-pharma p {
+    color: #ffffff5c;
+    font-size: 22px;
+    text-align: center;
+}
+.about-pharma .img {
+    display: flex;
+    width: 100%;
+    border-radius: 20px;
+    gap: 10px;
+}
+.about-pharma .img img {
+    border-radius: 20px;
+    width: 25%;
+}
+
+/* Story */
+.story {
+    width: 100%;
+    background-color: #b7acac58;
+}
+.story .container {
+    width: 97%;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    padding: 40px 80px;
+}
+.story .container h1 {
+    color: #007bff;
+}
+.story .container p {
+    text-align: center;
+}
+.story .container .private {
+    display: flex;
+    gap: 25px;
+}
+.story .container .private .pharma {
+    width: 40%;
+    border: 1px solid rgb(77, 72, 72);
+    padding: 20px;
+    border-radius: 40px;
+    transition: 0.5s ease;
+}
+.story .container .private .pharma:hover {
+    border: 1px solid rgb(255, 0, 0);
+}
+.story .container .private .pharma h2 {
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+/* Responsive Design */
+
+/* Tablet (1024px) */
+@media (max-width: 1024px) {
+    .about-pharma {
+        margin-top: 100px;
+        padding: 30px 40px;
+    }
+    .about-pharma h3 {
+        font-size: 22px;
+    }
+    .about-pharma h2 {
+        font-size: 36px;
+    }
+    .about-pharma p {
+        font-size: 18px;
+    }
+    .about-pharma .img {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .about-pharma .img img {
+        width: 45%;
+    }
+    .story .container {
+        padding: 30px 40px;
+    }
+    .story .container h1 {
+        font-size: 36px;
+    }
+    .story .container p {
+        font-size: 18px;
+    }
+    .story .container .private {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .story .container .private .pharma {
+        width: 100%;
+    }
+}
+
+/* Mobile Large (768px) */
+@media (max-width: 768px) {
+        .header {
+        height: auto;
+    }
+    .header .pro-container {
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        height: auto;
+        padding: 15px 0;
+    }
+    .header .pro-container .nav-bar {
+        width: 100%;
+        position: relative;
+    }
+    .header .pro-container .nav-bar ul {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        background-color: #0C35BC;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: 60px 20px 20px;
+        z-index: 10;
+    }
+    .header .pro-container .nav-bar ul.active {
+        display: flex;
+    }
+    .header .pro-container .nav-bar ul li a {
+        font-size: 16px;
+    }
+    .header .pro-container .login {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+    .header .pro-container .logo {
+        width: 50%;
+    }
+        .header .pro-container .logo img{
+            width: 100%;
+        }
+    .header .pro-container .menu-icon {
+        display: block;
+          
+    }
+    .header .pro-container .close-icon {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right:15px ;
+    }
+    .about-pharma {
+        margin-top: 50px;
+        padding: 20px;
+    }
+    .about-pharma h3 {
+        font-size: 20px;
+        padding: 8px;
+    }
+    .about-pharma h2 {
+        font-size: 28px;
+    }
+    .about-pharma p {
+        font-size: 16px;
+    }
+    .about-pharma .img {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .about-pharma .img img {
+        width: 100%;
+    }
+    .story .container {
+        padding: 20px;
+        margin: 30px auto;
+    }
+    .story .container h1 {
+        font-size: 28px;
+    }
+    .story .container p {
+        font-size: 16px;
+    }
+    .story .container .private .pharma {
+        padding: 15px;
+        border-radius: 20px;
+    }
+}
+
+/* Mobile Small (480px) */
+@media (max-width: 480px) {
+    .about-pharma {
+        margin-top: 30px;
+        padding: 15px;
+    }
+    .about-pharma h3 {
+        font-size: 18px;
+        padding: 6px;
+    }
+    .about-pharma h2 {
+        font-size: 24px;
+    }
+    .about-pharma p {
+        font-size: 14px;
+    }
+    .about-pharma .img {
+        gap: 10px;
+    }
+    .about-pharma .img img {
+        border-radius: 10px;
+    }
+    .story .container {
+        padding: 15px;
+        margin: 20px auto;
+    }
+    .story .container h1 {
+        font-size: 24px;
+    }
+    .story .container p {
+        font-size: 14px;
+    }
+    .story .container .private .pharma {
+        padding: 10px;
+    }
+    .story .container .private .pharma h2 {
+        font-size: 20px;
+    }
+    .story .container .private .pharma p {
+        font-size: 14px;
+    }
+}
